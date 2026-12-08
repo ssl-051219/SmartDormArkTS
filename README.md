@@ -108,13 +108,13 @@ node "<DevEco>/tools/hvigor/bin/hvigorw.js" --mode module \
 
 ## 七、运行截图
 
-![运行效果](docs/images/ui-preview.png)
+以下截图来自 HarmonyOS 模拟器实际运行（首页 / 规则编排 / 运行日志）：
 
-> 说明：`docs/images/ui-preview.png` 为界面效果图，可用真机截图覆盖同名文件以获得真实运行截图。
+![运行效果](docs/images/ui-real.png)
 
-数据恢复验证：
+设置页（环境仿真与数据管理）：
 
-![数据恢复](docs/images/data-recovery.png)
+![设置页](docs/images/settings-real.png)
 
 ## 八、测试
 
